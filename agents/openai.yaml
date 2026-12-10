@@ -1,0 +1,4 @@
+interface:
+  display_name: "Moban × Clare 品牌设计"
+  short_description: "用统一的角色与视觉资产制作墨伴和 Clare 的多巴胺矢量或童话油画宣传物料"
+  default_prompt: "用 $mobanclare-design 为 Clare 和墨伴做一张中英双语的多巴胺风格宣传海报。"
