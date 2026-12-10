@@ -43,3 +43,7 @@ Moban 文件来自 `交付/moban第五版/墨伴 Moban 角色素材.zip`，文�
 | [Clare 视觉总览](../assets/examples/clare-new-visuals.jpg) | 对比像素与油画的同一角色身份。 |
 | [CES 海报中英文对照](../assets/examples/ces-posters.jpg) | 对照两系列各自的排字与行动区，码位为空。 |
 | [CES 多巴胺周边](../assets/examples/ces-dopamine-merch.jpg) · [CES 童话周边](../assets/examples/ces-storybook-merch.jpg) | 核对不同物料上的尺寸感、包装和材质。 |
+| [第五版社媒首图](../assets/examples/moban-social-cover.jpg) | 1200 × 1600 的 3:4 宣传原稿，可核对标题、双角色和署名所占空间。 |
+| [多巴胺中文 A4](../assets/ces-print/posters/dopamine-zh.png) · [英文 A4](../assets/ces-print/posters/dopamine-en.png) | 双语修订版的独立正面原稿，核对矢量伙伴与像素 Clare 同框的比例、字体与码位。 |
+| [童话中文 A4](../assets/ces-print/posters/storybook-zh.png) · [英文 A4](../assets/ces-print/posters/storybook-en.png) | 独立正面原稿，核对油画、浅色纸边、衬线标题及留白。 |
+| [CES 印刷稿与刀线](ces-print.md) | 贴纸、冰箱贴、杯垫、钥匙扣共 28 款印刷面，附配套刀线、背卡和当次打样说明。 |
